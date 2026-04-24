@@ -1,0 +1,25 @@
+{
+  "name": "@mazhu/ipinfo",
+  "version": "1.0.0",
+  "description": "CLI tool to show IP, geolocation, DNS, ping, and traceroute info",
+  "main": "src/index.js",
+  "bin": {
+    "ipinfo": "src/index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ip",
+    "network",
+    "dns",
+    "geo",
+    "ping",
+    "cli"
+  ],
+  "author": "Mazhu",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
